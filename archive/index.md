@@ -12,7 +12,7 @@ first version of a personal site. meant to replicate mario kart wii's menu ui. c
 ### [Internet Corner v2 (Early 2025)](https://moxthepossum.nekoweb.org/legacy/v2)
 windows aero themed. first signs of mobile friendliness. first implementation of blog thing with 11ty
 
-### [Internet Corner v3 (Mid 2025)](https://moxthepossum.nekoweb.org/legavy/v3)
+### [Internet Corner v3 (Mid 2025)](https://moxthepossum.nekoweb.org/legacy/v3)
 complete site moved to 11ty with a minimalist design. fully mobile friendly
 
 ## "blog thing" archives
