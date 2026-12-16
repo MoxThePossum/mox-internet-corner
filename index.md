@@ -8,7 +8,7 @@ layout: base.njk
 
 **Note:** This site is always under construction, and bound to drastic changes at any point!
 
-### Wanna see what's new? Check [the changelog!](changelog/)
+### Wanna see what's new? Check [the changelog!](https://moxthepossum.nekoweb.org/legacy/v3/changelog/)
 
 ----
 
