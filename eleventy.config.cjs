@@ -5,7 +5,7 @@ module.exports = async function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("assets/webring/*");
     eleventyConfig.addPassthroughCopy("favicon.png");
     eleventyConfig.addPassthroughCopy("style/*");
-    eleventyConfig.addPassthroughCopy("basic.html")
+    eleventyConfig.addPassthroughCopy("favicon.bmp")
     
     const { EleventyRenderPlugin } = await import("@11ty/eleventy");
 	  eleventyConfig.addPlugin(EleventyRenderPlugin);
