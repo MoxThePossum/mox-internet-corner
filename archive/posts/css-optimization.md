@@ -3,7 +3,7 @@ title: Optimizing the site CSS
 datewritten: October 8th, 2025
 date: 2025-10-08
 desc: Some data about my CSS optimization process for this site.
-layout: posts.njk
+layout: posts.html
 ---
 # Optimizing the site CSS
 So I've spent the better part of yesterday doing some work on my site CSS. The goal: Make it less messy, while trying to save storage space.

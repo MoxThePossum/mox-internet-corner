@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="/style/base.css">
+<link rel="stylesheet" href="/style/title.css">
+<link rel="stylesheet" href="/style/nav.css">
+<head>
+<title>mox' blog thing</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<header>
+<a href="/"><h1 class="title">mox' blog thing</h1></a>
+<a href="/"><h1 class="mobiletitle">mox' blog thing</h1></a>
+<h2 class="subtitle">now part of the content archive, the place where old ass content is sent to rot</h2>
+<h3 class="mobilesubtitle">now part of the content archive, the place where old ass content is sent to rot</h2>
+</header>
+<div class="mobilesidebar">
+<a href="/sidebar">Sidebar >></a>
+</div>
+<div class="navigation">
+{% include "nav.html" %}
+</div>
+<hr>
+<main>
+<p></p>
+<a href="/archive/">return to page overview</a>
+{{ content }}
+</main>
+</body>

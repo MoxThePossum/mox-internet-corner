@@ -3,7 +3,7 @@ title: My Hackintosh experience
 datewritten: June 5th, 2025
 date: 2025-06-05
 desc: macOS on a non-Apple computer!
-layout: posts.njk
+layout: posts.html
 ---
 
 # My Hackintosh experience

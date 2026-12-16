@@ -3,7 +3,7 @@ title: Internet Corner v3 is here!
 datewritten: March 16th, 2025
 date: 2025-03-16
 desc: Another drastic design change is here!
-layout: posts.njk
+layout: posts.html
 ---
 
 # Internet Corner v3 is here!

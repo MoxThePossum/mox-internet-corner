@@ -3,7 +3,7 @@ title: My thoughts on Nintendo Switch 2
 datewritten: April 3rd, 2025
 date: 2025-04-03
 desc: Nintendo announced its new console yesterday, and I have mixed feelings about it.
-layout: posts.njk
+layout: posts.html
 ---
 
 # My thoughts on Nintendo Switch 2

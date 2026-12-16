@@ -1,6 +1,6 @@
 ---
 title: mox' internet corner
-layout: base.njk
+layout: base.html
 ---
 
 # oh, hi! welcome to my site!
@@ -12,7 +12,7 @@ layout: base.njk
 go check my **[about page](about/)** to find out!
 
 ## any text walls here?
-i write blog posts in the very accurately named **[blog thing](blog/)**!
+i put random stuffs whenever in the **[content collections](collections/)**, go take a look
 
 ## heyyy wait... something's different.
 spotted anything new? check the **[changelog](changelog/)** to see if its there!

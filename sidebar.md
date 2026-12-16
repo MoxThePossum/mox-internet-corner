@@ -1,4 +1,4 @@
 ---
-title: Oli's Internet Corner
-layout: mobilesidebar.njk
+title: mox' internet corner
+layout: mobilesidebar.html
 ---

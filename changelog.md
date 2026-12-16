@@ -1,10 +1,21 @@
 ---
 title: Site Changelog
-layout: base.njk
+layout: base.html
 ---
 
-# Site Changelog
-## Watch the evolution of (most) of the site. Dates are in MM/DD/YYYY.
+## site changelog
+### watch this site so you can see new stuff. dates are in MM/DD/YYYY. no im not american but i dont care
+
+### 12/16/2026
+#### successfully didnt do shit for three months
+#### but now its finally
+### site v4 (waow)
+#### - moved blog thing to a new section called [content archive](/archive/)
+#### - the previous sites can be accessed from there as well
+#### - added new section called [content collections](/collections/). its basically blog thing but not blog. so its thing
+#### - oh its empty btw i havent added anything yet
+#### - the sidebar lacks content now too
+#### - and all other pages have been rewritten and had their content changed too
 
 ### 9/3/2026
 #### i'm back??? yes! preparing for site v4 as we speak.

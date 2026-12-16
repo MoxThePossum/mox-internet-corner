@@ -1,26 +1,30 @@
 <link rel="stylesheet" href="/style/base.css">
 <link rel="stylesheet" href="/style/title.css">
 <link rel="stylesheet" href="/style/nav.css">
+<link rel="stylesheet" href="/style/sidebar.css">
 <head>
-<title>mox' blog thing</title>
+<title>mox' content archive</title>
 <link rel="icon" type="image/png" href="/favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 <header>
-<a href="/"><h1 class="title">mox' blog thing</h1></a>
-<a href="/"><h1 class="mobiletitle">mox' blog thing</h1></a>
-<h2 class="subtitle">A place where I dump my thoughts in small (or big) text blocks.</h2>
-<h3 class="mobilesubtitle">A place where I dump my thoughts in small (or big) text blocks.</h2>
+<a href="/"><h1 class="title">mox' content archive</h1></a>
+<a href="/"><h1 class="mobiletitle">mox' content archive</h1></a>
+<h2 class="subtitle">where old ass content is sent to rot.</h2>
+<h3 class="mobilesubtitle">where old ass content is sent to rot.</h2>
 </header>
 <div class="mobilesidebar">
 <a href="/sidebar">Sidebar >></a>
 </div>
 <div class="navigation">
-{% include "nav.njk" %}
+{% include "nav.html" %}
 </div>
 <hr>
 <main>
-{{ content | safe}}
+<aside>
+    
+</aside>
+{{ content }}
 </main>
 </body>

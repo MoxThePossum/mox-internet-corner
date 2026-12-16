@@ -3,7 +3,7 @@ title: New site design! (v2)
 datewritten: March 8th, 2025
 date: 2025-03-08
 desc: The site got a redesign, making it better on mobile and getting a new Windows 7/Aero style.
-layout: posts.njk
+layout: posts.html
 ---
 
 # New site design!

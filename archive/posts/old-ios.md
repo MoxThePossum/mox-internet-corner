@@ -3,7 +3,7 @@ title: I love old iOS
 datewritten: March 23rd, 2025
 date: 2025-03-23
 desc: I ramble about little details that make iOS 7 through 10 feel so much better than modern iOS.
-layout: posts.njk
+layout: posts.html
 ---
 
 # I love old iOS

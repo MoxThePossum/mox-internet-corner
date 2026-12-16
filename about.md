@@ -1,40 +1,35 @@
 ---
-title: About
-layout: base.njk
+title: about
+layout: base.html
 ---
 
-# About Me!
-## Who am I, anyway?
-Hey, I'm TheOliveOli, or just Oli. I'm a random lad making silly Mario Kart videos on the Internet.
-I'm not just interested in Mario related things, but also in technology. Besides making videos, I also try and do a little programming in my free time. And I work on this website, obviously.
+# about me
+## soo who are you, anyway?
+i'm mox, and i make stuff i sometimes have no idea how to make just for the sake of it. this includes messing around with the hardware i have available, making videos for a totally not inactive youtube channel and localizing games for some reason??? (look its fun okay i dont know how) the main ones being super mario bros. remastered and antivirus survivors 2003 professional for now.
 
-## My interests!
-### Video games
-My favorite Mario Kart game is 8 Deluxe, of course, with Mario Kart Double Dash, Wii and 7 being other games I played the most and I really liked.
-My favorite Mario Platformer meanwhile has to be the Mario Galaxy series, and I don't think there's much more to say, these games were just perfect, from the controls to the soundtrack, atmosphere and level design.
-But I'm also into Sonic games! I'm more of a modern Sonic kinda guy though. My favorite games are Sonic Generations, Sonic Adventure and Sonic Mania!
-Other games I play are Aurascope, Forza Horizon 4, Portal 2, Mario Kart Tour and more.
-### Computer hardware & programming
-PC Hardware and operating systems are very much my kind of thing. I mean, why else would I be constantly OS hopping! (okay maybe that's not really a good thing)
-In terms of programming, I'm honestly not that great, although I'm trying to get better and better every time I work on something.
-Some of the stuff I made include: A few scrapped Unity games, this website and a silly little tax calculation program I made for a school project.
-### Music
-My music taste is kinda basic: I'm mostly into stuff you'd hear on the radio (so Pop and Dance genres) and video game OST.
+wow this gal sure does do lots of things huh
 
-**Favorite songs:**
-- Beat Of Your Heart - Purple Disco Machine
-- Walk With Me - Felix Jaehn
-- LoveDrug - Lady Gaga
-- All My Life - Purple Disco Machine
-- Something On My Mind - Purple Disco Machine
+## ok thats cool and all but i want to know MORE
+wtf thats kinda creepy anyway yeah sure
+### the videos gaymes
+honestly i cant even describe my own tastes i play soooooo much shit its insane. like lets see we have racing, roguelikes, dungeon crawlers, platformers, rpgs, stuff like that in no particular order.
 
-**Favorite video game music tracks:**
-- Rooftop Run (Act 1), Sonic Generations
-- Rooftop Run (Daytime), Sonic Unleashed
-- Starstone Forest (Area 2), Aurascope
-- Speed Highway (Act 1), Sonic Generations
-- Windmill Isle (Daytime), Sonic Unleashed
-- Big Blue, Mario Kart 8 (Deluxe)
+i do in fact play the certified trans games such as uhhhhh uhmmmm celeste (its peak though soooo yeah)
 
-## Contact:
-The best way is through Discord, my username is @theoliveoli. You can also write me an E-Mail at theoliveoli38@gmail.com.
+ive also bought some proper consoles recently so im not stuck on my pc, i got a nintendo dsi xl with hit games such as breaking bad ds, a nintendo 3ds i paid wayyyyy too much money for thank you social media nostalgiabait and a nintendo switch too.
+
+### puters
+i broke like five motherboards in the span of a year i dont even know how they just broke because they fucking hate me
+
+but yeah i do lots of weird shit with my hardware a lot. like my laptop just has two random screws on its backplate cause i messed up a screen repair. ran macos on it too (its a random ass dell latitude) but now its got arch and windows yeah im lazy like that i still use windows
+
+at least i didnt break my rtx 5060 yet. tho wouldve been cool if i did that gpu fucking sucks. like not as a gaming gpu but as a linux compatible gpu, fuck you nvidia
+### music
+i dont even know how to describe my music taste cause its all vocaloid and random video game osts.
+
+w flavor foley and jamie paige tho go check them out
+
+but in case you do want to listen to the stuff i listen to you can [access my main playlist here.](https://music.youtube.com/playlist?list=PLbOaIse3Ym8o)
+
+## contact
+....why would you even wanna do that? but just hmu on discord i guess my username is @moxthepossum
