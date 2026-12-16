@@ -13,6 +13,5 @@ layout: base.njk
 ----
 
 ## Welcome to Internet Corner v3.
-### For archival purposes, you can still view the previous iterations of my site!
-#### [View Internet Corner v1!](legacy/v1/)
-#### [View Internet Corner v2!](legacy/v2/)
+### Want to return to the current site version?
+#### [Back to current Internet Corner!](https://moxthepossum.nekoweb.org/)
