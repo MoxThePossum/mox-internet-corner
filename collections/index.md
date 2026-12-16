@@ -3,7 +3,7 @@ title: mox' content collections
 layout: collections.html
 ---
 
-it's currently empty, check out these sick ass category names in the meantime
+it's currently partly empty, check out these sick ass category names in the meantime
 
 ## stuff to check out
 
@@ -12,3 +12,4 @@ it's currently empty, check out these sick ass category names in the meantime
 
 
 ## ...and everything else
+[pronouns page](pages/pronouns) - its like pronouns.page except self hosted and less functional!!!
