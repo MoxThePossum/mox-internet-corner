@@ -7,4 +7,4 @@ layout: posts.njk
 ---
 
 # Posts have moved!
-I have moved all posts present here to the [modern site](https://moxxthepossum.nekoweb.org)!
+I have moved all posts present here to the [modern site](https://moxthepossum.nekoweb.org)!
