@@ -2,7 +2,7 @@
 title: Posts have moved!
 datewritten: October 3rd, 2025
 date: 2025-10-03
-desc: You can now find all posts on Site v4.
+desc: You can now find all posts on the current site.
 layout: posts.njk
 ---
 
